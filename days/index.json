@@ -1,6 +1,16 @@
 {
  "days": [
   {
+   "date": "2026-11-29",
+   "register": "Today the world is mostly about political maneuvering, natural disasters, and civic unrest.",
+   "themes": [
+    "The exhaustion of endless conflict",
+    "The shock of sudden disaster",
+    "The struggle for dignity and voice"
+   ],
+   "season": "Advent"
+  },
+  {
    "date": "2026-11-28",
    "register": "Today the world is mostly about political uncertainty, sudden disasters, and the quiet persistence of daily life.",
    "themes": [
