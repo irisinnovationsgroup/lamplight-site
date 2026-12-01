@@ -1,6 +1,16 @@
 {
  "days": [
   {
+   "date": "2026-12-01",
+   "register": "Today the world is mostly about political maneuvering, severe weather events, and ongoing geopolitical tensions.",
+   "themes": [
+    "Living in the shadow of sudden storms",
+    "The heavy burden of political uncertainty",
+    "Enduring the cost of distant conflicts"
+   ],
+   "season": "Advent"
+  },
+  {
    "date": "2026-11-30",
    "register": "Today the world is mostly about political shifts, natural disasters, and ongoing conflicts.",
    "themes": [
