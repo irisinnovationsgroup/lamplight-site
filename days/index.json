@@ -1,6 +1,16 @@
 {
  "days": [
   {
+   "date": "2026-12-02",
+   "register": "Today the world is mostly about political shifts, extreme weather events, and ongoing geopolitical tensions.",
+   "themes": [
+    "Ground that keeps moving under people",
+    "Waiting for the storm to pass",
+    "Navigating uncertain futures"
+   ],
+   "season": "Advent"
+  },
+  {
    "date": "2026-12-01",
    "register": "Today the world is mostly about political maneuvering, severe weather events, and ongoing geopolitical tensions.",
    "themes": [
