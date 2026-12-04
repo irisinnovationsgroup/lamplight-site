@@ -1,6 +1,26 @@
 {
  "days": [
   {
+   "date": "2026-12-04",
+   "register": "Today the world is mostly about political transitions, legal proceedings, and regional conflicts.",
+   "themes": [
+    "The heavy cost of displacement",
+    "The struggle for justice and truth",
+    "The anxiety of unseen threats"
+   ],
+   "season": "Advent"
+  },
+  {
+   "date": "2026-12-03",
+   "register": "Today the world is mostly about political maneuvering, natural disasters, and the daily struggle for survival amid uncertainty.",
+   "themes": [
+    "The ground that keeps moving under people",
+    "The fear of invisible threats closing in",
+    "The struggle to hold on to dignity"
+   ],
+   "season": "Advent"
+  },
+  {
    "date": "2026-12-02",
    "register": "Today the world is mostly about political shifts, extreme weather events, and ongoing geopolitical tensions.",
    "themes": [
