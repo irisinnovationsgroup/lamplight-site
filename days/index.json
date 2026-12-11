@@ -1,6 +1,16 @@
 {
  "days": [
   {
+   "date": "2026-12-11",
+   "register": "Today the world is mostly about political upheaval, technological shifts, and regional conflicts.",
+   "themes": [
+    "Leadership in times of crisis",
+    "The weight of ongoing conflict",
+    "Anxiety over technological change"
+   ],
+   "season": "Advent"
+  },
+  {
    "date": "2026-12-10",
    "register": "Today the world is mostly about political shifts, technological anxieties, and ongoing conflicts.",
    "themes": [
