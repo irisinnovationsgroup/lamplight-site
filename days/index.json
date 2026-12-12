@@ -1,6 +1,16 @@
 {
  "days": [
   {
+   "date": "2026-12-12",
+   "register": "Today the world is mostly about political transitions, cyber vulnerabilities, and ordinary holiday preparations.",
+   "themes": [
+    "The fragility of digital security",
+    "The uncertainty of political change",
+    "The quiet persistence of daily life"
+   ],
+   "season": "Advent"
+  },
+  {
    "date": "2026-12-11",
    "register": "Today the world is mostly about political upheaval, technological shifts, and regional conflicts.",
    "themes": [
