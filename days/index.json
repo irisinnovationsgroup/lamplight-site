@@ -1,6 +1,16 @@
 {
  "days": [
   {
+   "date": "2026-12-13",
+   "register": "Today the world is mostly about sudden disasters, political instability, and the quiet persistence of daily life amidst global tension.",
+   "themes": [
+    "Shattered homes and displaced lives",
+    "The fragility of trust and safety",
+    "The weight of political failure"
+   ],
+   "season": "Advent"
+  },
+  {
    "date": "2026-12-12",
    "register": "Today the world is mostly about political transitions, cyber vulnerabilities, and ordinary holiday preparations.",
    "themes": [
