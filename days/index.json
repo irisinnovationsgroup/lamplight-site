@@ -1,6 +1,16 @@
 {
  "days": [
   {
+   "date": "2026-12-27",
+   "register": "Today the world is mostly about ongoing conflicts, natural disasters, and political tensions alongside ordinary daily life.",
+   "themes": [
+    "Living in the shadow of sudden violence",
+    "Waiting for the storm to pass",
+    "Struggling with political uncertainty"
+   ],
+   "season": "Christmastide"
+  },
+  {
    "date": "2026-12-26",
    "register": "Today the world is mostly about sudden disruptions to daily life, ranging from geopolitical tensions to natural disasters and technical failures.",
    "themes": [
