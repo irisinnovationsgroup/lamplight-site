@@ -1,6 +1,16 @@
 {
  "days": [
   {
+   "date": "2027-01-02",
+   "register": "Today the world is mostly about geopolitical tensions, weather disruptions, and new year reflections.",
+   "themes": [
+    "Living under the shadow of sudden violence",
+    "Enduring the weight of political decisions",
+    "Navigating the chaos of natural forces"
+   ],
+   "season": "Christmastide"
+  },
+  {
    "date": "2027-01-01",
    "register": "Today the world is mostly about navigating sudden disruptions, from natural disasters to geopolitical tensions, while marking the passage of time.",
    "themes": [
